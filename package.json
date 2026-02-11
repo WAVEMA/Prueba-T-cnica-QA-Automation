@@ -1,0 +1,23 @@
+{
+  "name": "playwright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22.15.30",
+    "@types/pdf-parse": "^1.1.5"
+  },
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "type": "commonjs"
+}
